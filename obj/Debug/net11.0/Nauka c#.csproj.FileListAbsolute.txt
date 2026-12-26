@@ -1,0 +1,17 @@
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.exe
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.deps.json
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.runtimeconfig.json
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.runtimeconfig.dev.json
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.dll
+C:\Users\Admin\Desktop\Nauka c#\bin\Debug\net11.0\Nauka c#.pdb
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.sourcelink.json
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.dll
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\refint\Nauka c#.dll
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.pdb
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\ref\Nauka c#.dll
+C:\Users\Admin\Desktop\Nauka c#\obj\Debug\net11.0\Nauka c#.csproj.Up2Date
