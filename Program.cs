@@ -8,19 +8,15 @@ namespace Program
         static void Main(String[] args)
         {
             
-            for (int i = 1; i <= 20; i++)
+            for (int i = 1; i <= 10; i++)
             {
-                for (int j = 1; j <= 20; j++)
-                {   
-                    if (i * j > 99)
+                for (int j = 1; j <= 10; j++)
+                {   if (i * j > 9)
                     {
-                        Console.Write(" {0}", j * i);
-                    } else if (i * j > 9)
-                    {
-                        Console.Write("  {0}", i * j);
+                        Console.Write(" {0}", i * j);
                     } else
                     {
-                        Console.Write("   {0}", i * j);
+                        Console.Write("  {0}", i * j);
                     }
                 }
                 Console.WriteLine();

@@ -1,0 +1,15 @@
+C:\Users\tolon\Desktop\csharp\bin\Debug\net10.0\Nauka c#.exe
+C:\Users\tolon\Desktop\csharp\bin\Debug\net10.0\Nauka c#.deps.json
+C:\Users\tolon\Desktop\csharp\bin\Debug\net10.0\Nauka c#.runtimeconfig.json
+C:\Users\tolon\Desktop\csharp\bin\Debug\net10.0\Nauka c#.dll
+C:\Users\tolon\Desktop\csharp\bin\Debug\net10.0\Nauka c#.pdb
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.AssemblyInfoInputs.cache
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.AssemblyInfo.cs
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.csproj.CoreCompileInputs.cache
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.sourcelink.json
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.dll
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\refint\Nauka c#.dll
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.pdb
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\Nauka c#.genruntimeconfig.cache
+C:\Users\tolon\Desktop\csharp\obj\Debug\net10.0\ref\Nauka c#.dll
